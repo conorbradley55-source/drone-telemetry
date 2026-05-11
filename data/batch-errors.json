@@ -1,0 +1,46 @@
+[
+  {
+    "droneId": "DRONE-BAD-1",
+    "timestamp": "06/02/2024 09:00:00",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": { "battery": 80 }
+  },
+  {
+    "droneId": "DRONE-BAD-2",
+    "timestamp": "2024-06-02T09:01:00.000Z",
+    "eventType": "CRUISE",
+    "statusCode": 0,
+    "telemetryData": { "battery": 70 }
+  },
+  {
+    "droneId": "DRONE-BAD-3",
+    "timestamp": "2024-06-02T09:02:00.000Z",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": { "battery": 150 }
+  },
+  {
+    "droneId": "DRONE-BAD-4",
+    "timestamp": "2024-06-02T09:03:00.000Z",
+    "eventType": "ALERT",
+    "statusCode": 0,
+    "telemetryData": {
+      "location": { "lat": 95.0, "lon": -6.2603, "altitude": 80 }
+    }
+  },
+  {
+    "droneId": "",
+    "timestamp": "2024-06-02T09:04:00.000Z",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": { "signalStrength": -55 }
+  },
+  {
+    "droneId": "DRONE-BAD-6",
+    "timestamp": "2024-06-02T09:05:00.000Z",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": {}
+  }
+]

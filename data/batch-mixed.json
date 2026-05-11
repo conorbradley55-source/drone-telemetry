@@ -1,0 +1,58 @@
+[
+  {
+    "droneId": "DRONE-001",
+    "timestamp": "2024-06-02T10:00:00.000Z",
+    "eventType": "TAKEOFF",
+    "statusCode": 0,
+    "telemetryData": {
+      "battery": 97,
+      "location": { "lat": 53.3498, "lon": -6.2603, "altitude": 0 },
+      "speed": 0,
+      "heading": 90
+    }
+  },
+  {
+    "droneId": "DRONE-BAD-1",
+    "timestamp": "not-a-date",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": { "battery": 60 }
+  },
+  {
+    "droneId": "DRONE-002",
+    "timestamp": "2024-06-02T10:02:00.000Z",
+    "eventType": "WAYPOINT",
+    "statusCode": 0,
+    "telemetryData": {
+      "battery": 88,
+      "location": { "lat": 53.3521, "lon": -6.2551, "altitude": 75 },
+      "speed": 11.0,
+      "heading": 60,
+      "signalStrength": -68
+    }
+  },
+  {
+    "droneId": "DRONE-BAD-2",
+    "timestamp": "2024-06-02T10:03:00.000Z",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": { "battery": -10 }
+  },
+  {
+    "droneId": "DRONE-003",
+    "timestamp": "2024-06-02T10:04:00.000Z",
+    "eventType": "ALERT",
+    "statusCode": 2,
+    "telemetryData": {
+      "battery": 12,
+      "signalStrength": -95
+    }
+  },
+  {
+    "droneId": "DRONE-BAD-3",
+    "timestamp": "2024-06-02T10:05:00.000Z",
+    "eventType": "UNKNOWN_TYPE",
+    "statusCode": 0,
+    "telemetryData": { "battery": 75 }
+  }
+]

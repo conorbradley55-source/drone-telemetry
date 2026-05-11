@@ -1,0 +1,78 @@
+[
+  {
+    "droneId": "DRONE-001",
+    "timestamp": "2024-06-01T08:00:00.000Z",
+    "eventType": "TAKEOFF",
+    "statusCode": 0,
+    "telemetryData": {
+      "battery": 98,
+      "location": { "lat": 53.3498, "lon": -6.2603, "altitude": 0 },
+      "speed": 0,
+      "heading": 90
+    }
+  },
+  {
+    "droneId": "DRONE-001",
+    "timestamp": "2024-06-01T08:05:00.000Z",
+    "eventType": "WAYPOINT",
+    "statusCode": 0,
+    "telemetryData": {
+      "battery": 91,
+      "location": { "lat": 53.3521, "lon": -6.2551, "altitude": 80 },
+      "speed": 12.4,
+      "heading": 92,
+      "signalStrength": -65
+    }
+  },
+  {
+    "droneId": "DRONE-002",
+    "timestamp": "2024-06-01T08:03:00.000Z",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": {
+      "battery": 74,
+      "location": { "lat": 53.3461, "lon": -6.2675, "altitude": 55 }
+    }
+  },
+  {
+    "droneId": "DRONE-003",
+    "timestamp": "2024-06-01T08:07:30.000Z",
+    "eventType": "ALERT",
+    "statusCode": 2,
+    "telemetryData": {
+      "battery": 18,
+      "signalStrength": -98
+    }
+  },
+  {
+    "droneId": "DRONE-002",
+    "timestamp": "2024-06-01T08:10:00.000Z",
+    "eventType": "LANDING",
+    "statusCode": 0,
+    "telemetryData": {
+      "battery": 61,
+      "location": { "lat": 53.3480, "lon": -6.2610, "altitude": 0 },
+      "speed": 0
+    }
+  },
+  {
+    "droneId": "DRONE-BAD",
+    "timestamp": "not-a-real-timestamp",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": { "battery": 50 }
+  },
+  {
+    "droneId": "DRONE-004",
+    "eventType": "HOVER",
+    "statusCode": 0,
+    "telemetryData": { "battery": 80 }
+  },
+  {
+    "droneId": "DRONE-005",
+    "timestamp": "2024-06-01T08:12:00.000Z",
+    "eventType": "STATUS",
+    "statusCode": 0,
+    "telemetryData": { "battery": 150 }
+  }
+]

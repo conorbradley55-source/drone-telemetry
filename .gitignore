@@ -3,4 +3,3 @@ dist/
 coverage/
 .env
 *.js.map
-INTERVIEW_PREP.md
